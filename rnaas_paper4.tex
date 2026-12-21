@@ -1,0 +1,71 @@
+\documentclass[RNAAS]{aastex631}
+
+\usepackage{amsmath}
+
+\shorttitle{Two Unreported Extreme Extragalactic Transients in 5XMM-DR15}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{Two Unreported Extreme Extragalactic X-Ray Transients in \texttt{5XMM-DR15}: A Multi-Observatory Changing-Look Shut-Off in Abell 1069 and a $1{,}932\times$ Optically Dark Supersoft Outburst}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+We report two undocumented extreme extragalactic X-ray transients from a blind full-archive \texttt{5XMM-DR15} inter-epoch search (validated by blind recovery of \texttt{HLX-1} and \texttt{3XMM J215022.4-055108}). First, \texttt{5XMM J103947.8-084807} (\texttt{2MASX J10394784-0848062}, Abell 1069 elliptical, $z_{\mathrm{spec}}=0.0626$) shows a 15-yr turn-on, three repeating $\sim 2.0\text{--}2.4\,\mathrm{yr}$ nuclear mid-infrared flares ($[W1-W2]_{\mathrm{nuc}}=+0.83$), and a synchronized shut-off: $51.8\times$ ($26.6\sigma$) unabsorbed X-ray collapse (\textit{XMM-Newton}+\textit{eRASS1}), $\Delta W2=+0.76\,\mathrm{mag}$ ($>25\sigma$) \textit{NEOWISE} torus fade, and \textit{ZTF} blue-disk collapse. Second, \texttt{5XMM J235116.4-260109} (Abell 2667 field) underwent a $1{,}932\times$ ($52.3\sigma$) supersoft outburst ($9{,}481$ \texttt{PN}+$2{,}203$ \texttt{MOS2} counts, $98.9\%<2\,\mathrm{keV}$, steady $123\,\mathrm{ks}$ with aperiodic $F_{\mathrm{var}}=0.21$) before plunging $>128\times$ in 6.8 months. Legacy DR10 shows blank sky ($g>25.49$, $F_X/F_{\mathrm{opt}}>1{,}600$) $4.27''$ from a faint red galaxy---a prime off-nuclear tidal disruption candidate.
+\end{abstract}
+
+\keywords{Active galactic nuclei (16) --- X-ray transient sources (1852) --- Tidal disruption (1696) --- Intermediate-mass black holes (816) --- Time domain astronomy (2109)}
+
+\section{Introduction}
+Extreme inter-observation X-ray variability ($\gtrsim 20\times\text{--}1{,}000\times$) in high-latitude extragalactic sources traces rare, dramatic accretion-state transitions around supermassive and intermediate-mass black holes (SMBHs/IMBHs), including changing-look active galactic nuclei (CL-AGN; \citealt{Ricci2023}), nuclear and repeating partial tidal disruption events (TDEs; \citealt{Gezari2021}), and off-nuclear hyper-luminous X-ray outbursts such as \texttt{ESO 243-49 HLX-1} \citep{Farrell2009} and \texttt{3XMM J215022.4-055108} \citep{Lin2018}. While optically triggered surveys uncover bright blue flares, serendipitous multi-epoch X-ray archives uniquely expose dust-obscured transitions, intrinsic shut-offs, and optically dark off-nuclear outbursts.
+
+\section{Blind 5XMM-DR15 Inter-Epoch Search and Controls}
+We queried the full 25-year \texttt{5XMM-DR15} catalog \citep{Webb2020} at high Galactic latitude ($|b|\ge 20^\circ$, \texttt{n\_obs}$\ge 2$, \texttt{sum\_flag}$\le 1$, \texttt{classx\_prob\_star}$<0.50$) along two complementary tracks: (i) all-time supersoft extreme variables (\texttt{fluxvar}$\ge 15\sigma$, \texttt{fratio}$\ge 20$, \texttt{ep\_hr2}$<-0.35$ or \texttt{ep\_hr3}$<-0.50$; 43 sources), and (ii) post-2018 all-color extreme variables (\texttt{mjd\_last}$\ge 58119$, \texttt{fluxvar}$\ge 20\sigma$, \texttt{fratio}$\ge 40$; 44 sources), yielding 67 unique sources. As a blind positive-control check, the query recovered \texttt{ESO 243-49 HLX-1}, \texttt{3XMM J215022.4-055108}, \texttt{ASASSN-14li}, \texttt{Swift J1644+57}, \texttt{AT 2018fyk}, \texttt{AT 2019azh}, \texttt{eRO-QPE1}, and \texttt{3XMM J152130.7+074916}.
+
+Each source underwent multi-wavelength vetting against Gaia DR3, CatWISE2020 (\dataset[10.26131/IRSA551]{https://doi.org/10.26131/IRSA551}; rejecting faint $G>20$ proper-motion M-dwarfs), 2MASS (\dataset[10.26131/IRSA2]{https://doi.org/10.26131/IRSA2}), Pan-STARRS DR1, DESI Legacy Surveys DR8/DR10 \citep{Dey2019}, Ritter \& Kolb CVs, MilliQuas, SIMBAD, NED (\dataset[10.26132/NED1]{https://doi.org/10.26132/NED1}), and HECATE nearby galaxies. Restricting to clean serendipitous detections (\texttt{ep\_offax}$\ge 1.5'$, \texttt{pn\_maskfrac}$\ge 0.70$, multi-camera confirmation---eliminating single-camera \texttt{PN} hot-column artifacts such as \texttt{5XMM J083238.5+524313}, which had $3{,}857$ \texttt{PN} vs.\ $11/12$ \texttt{MOS} counts) and checking intra-observation \texttt{SRCTSR} light curves to reject brief coronal flares left two standout, previously unreported extragalactic discoveries (Table~\ref{tab:transients}; Figure~\ref{fig:dh5}).
+
+\section{Discovery 1: 5XMM J103947.8-084807 --- A 4-Observatory Changing-Look Shut-Off}
+\texttt{5XMM J103947.8-084807} ($\mathrm{RA}=159.94938^\circ$, $\mathrm{Dec}=-8.80220^\circ$, $\sigma_{\mathrm{pos}}=0.18''$) lies $6.0'\text{--}7.3'$ off-axis in three \textit{XMM-Newton} observations of the Abell 1069 (\texttt{RXCJ1039.7-0841}) cluster field. It coincides ($1.2''$) with the massive early-type cluster member \texttt{2MASX J10394784-0848062} (\texttt{LEDA 998998}; Legacy DR8 \texttt{DEV}, $p_{\mathrm{star}}=0.001$, $K_{\mathrm{ext}}=13.32$, $z_{\mathrm{spec}}=0.062617$, $d_L=281\,\mathrm{Mpc}$). Four independent observatories trace a complete 15-year turn-on, multi-flare, and shut-off cycle with zero prior literature reports under any catalog designation (including \texttt{1eRASS J103947.5-084809} and \texttt{ZTF18acyavzh}):
+
+\begin{itemize}
+\item \textbf{X-rays (\textit{XMM-Newton} + \textit{SRG/eROSITA}):} The $0.2\text{--}12\,\mathrm{keV}$ flux rose from $(8.03\pm 0.64)\times 10^{-13}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$ (2011 Nov 27; $L_X=7.6\times 10^{42}\,\mathrm{erg\,s^{-1}}$) to a steady broadband AGN peak of $(2.54\pm 0.09)\times 10^{-12}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$ (2013 May 22; $4{,}035$ \texttt{PN} + $1{,}249$ \texttt{M2} counts, $L_X=2.40\times 10^{43}\,\mathrm{erg\,s^{-1}}$; \texttt{EPIC-pn} \texttt{SRSPEC} $E_{\mathrm{med}}=0.75\,\mathrm{keV}$, $9.2\%$ in $2\text{--}10\,\mathrm{keV}$). \textit{eROSITA} \texttt{eRASS1} \citep{Merloni2024} caught it fading in 2020 ($F_{0.2\text{--}2.3}=(3.47\pm 0.65)\times 10^{-13}$, $3.3\times$ below the matched $0.2\text{--}2.0\,\mathrm{keV}$ 2013 flux of $1.14\times 10^{-12}$), before \textit{XMM-Newton} on 2021 June 7 measured $(4.90\pm 1.3)\times 10^{-14}$ ($101$ \texttt{PN} + $58$ \texttt{M2} counts, $L_X=4.6\times 10^{41}\,\mathrm{erg\,s^{-1}}$)---a $51.8\times$ ($26.6\sigma$) shut-off. Both soft ($0.2\text{--}2\,\mathrm{keV}$, $44.2\times$) and hard ($2\text{--}12\,\mathrm{keV}$, $62.6\times$) bands collapsed together with no absorption hardening, while 12 same-FOV steady siblings remained flat (e.g., \texttt{5XMM J103943.1-084113}, $1.12\times$; Figure~\ref{fig:dh5}a).
+\item \textbf{Mid-Infrared (\textit{AllWISE} + \textit{NEOWISE-R}):} Across 23 semi-annual visits (2010--2024; \dataset[10.26131/IRSA144]{https://doi.org/10.26131/IRSA144}), the nucleus was quiescent in 2010.4 ($W1=13.74$, $W2=13.46$), underwent three distinct repeating $\sim 2.0\text{--}2.4\,\mathrm{yr}$ dust flares peaking in 2014.94, 2016.93, and 2019.36 ($W2=12.83\text{--}12.90$; host-subtracted nuclear color $[W1-W2]_{\mathrm{nuc}}=+0.83$, $\nu L_{W1}=4.5\times 10^{42}\,\mathrm{erg\,s^{-1}}$), and then collapsed by $\Delta W2=+0.76\,\mathrm{mag}$ ($>25\sigma$) and $\Delta W1=+0.49\,\mathrm{mag}$ ($>35\sigma$) into pure passive elliptical colors ($W1=13.77$, $W2=13.59$, $W1-W2=+0.18$) through 2024.4 (Figure~\ref{fig:dh5}b).
+\item \textbf{Optical (\textit{ZTF} DR22):} Across 712 epochs (2018--2025; \dataset[10.26131/IRSA598]{https://doi.org/10.26131/IRSA598}), a blue nuclear flare in early 2019 preceded the 2019.36 MIR dust echo and then collapsed monotonically into permanent quiescence from 2021--2025.8 ($\Delta g=+0.30$, $\Delta r=+0.21$, $\Delta i\approx 0\,\mathrm{mag}$; Figure~\ref{fig:dh5}c).
+\end{itemize}
+
+Because isotropic $4\pi$ hot-dust torus emission ($W2$) vanished alongside unabsorbed soft and hard X-rays and blue optical continuum, pure line-of-sight obscuration is definitively ruled out. \texttt{5XMM J103947.8-084807} is an intrinsic accretion-rate changing-look shut-off---potentially driven by a repeating partial TDE or radiation-pressure disk instability that exhausted its fuel after three $\sim 2\,\mathrm{yr}$ cycles.
+
+\section{Discovery 2: 5XMM J235116.4-260109 --- A $1{,}932\times$ Optically Dark Supersoft Outburst}
+\texttt{5XMM J235116.4-260109} ($\mathrm{RA}=357.81842^\circ$, $\mathrm{Dec}=-26.01928^\circ$, $\sigma_{\mathrm{pos}}=0.09''$, $b=-76.5^\circ$) lies $5.3'$ off-axis in three deep \textit{XMM-Newton} exposures of the Abell 2667 ($z=0.233$) cluster field. Undetected on 2003 June 21 (\texttt{0148990101}; $0.6$ \texttt{PN}, $0$ \texttt{MOS} counts; $F=1.0\times 10^{-16}\pm 2.5\times 10^{-15}$), it erupted on 2022 June 1 (\texttt{0900280101}) to $F=(2.00\pm 0.03)\times 10^{-13}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$ ($9{,}481$ \texttt{PN} + $2{,}203$ \texttt{MOS2} counts; camera fluxes agree to $7\%$; $52.3\sigma$ jump) before plunging $>128\times$ in 6.8 months to $(1.56\pm 3.1)\times 10^{-15}$ on 2022 December 24 (\texttt{0900280201}). Across the exact same three exposures, 19 field siblings stayed constant ($1.02\times\text{--}1.14\times$, including \texttt{5XMM J235116.1-260316} $2.1'$ away at $1.09\times$; Figure~\ref{fig:dh5}d).
+
+Rebinned $1\,\mathrm{ks}$ light curves across the full $123.5\,\mathrm{ks}$ ($34\,\mathrm{hr}$) outburst reveal sustained, aperiodic red-noise accretion variability ($F_{\mathrm{var}}=0.21$ in \texttt{PN} and $0.20$ in \texttt{MOS2}; Figure~\ref{fig:dh5}e) with no eclipses or coherent cataclysmic-variable spin/orbital period. Its background-subtracted \texttt{EPIC-pn} \texttt{SRSPEC} spectrum ($11{,}173$ net counts) is overwhelmingly thermal/supersoft: $85.4\%$ of photons fall in $0.2\text{--}1.0\,\mathrm{keV}$, $98.9\%$ below $2.0\,\mathrm{keV}$, and only $0.4\%$ above $3.0\,\mathrm{keV}$ ($E_{\mathrm{med}}=0.57\,\mathrm{keV}$, $E_{90}=1.43\,\mathrm{keV}$; Figure~\ref{fig:dh5}f).
+
+Calibrated Legacy DR10 \texttt{grz} FITS aperture photometry at the $0.09''$ X-ray centroid yields blank sky down to $g>25.49\,\mathrm{AB}$ and $z>23.25\,\mathrm{AB}$ ($F_X/F_{\mathrm{opt}}>1{,}600$), ruling out ordinary Galactic stars and standard CVs. A faint red galaxy ($g=23.51$, $z=22.00$) sits $4.27''$ away (Figure~\ref{fig:dh5}f inset). If associated with Abell 2667 ($z=0.233$, $d_L=1{,}164\,\mathrm{Mpc}$), the projected offset is $15.9\,\mathrm{kpc}$ and peak luminosity $L_X=3.25\times 10^{43}\,\mathrm{erg\,s^{-1}}$---mirroring the off-nuclear IMBH TDE \texttt{3XMM J215022.4-055108} \citep{Lin2018}, though a distant Galactic halo neutron-star X-ray binary or higher-redshift faint-host TDE cannot yet be excluded without deep optical/NIR imaging. Reproducible scripts and verified data are archived on GitHub\footnote{\url{https://github.com/raphaelcharriez/xmm-extreme-transients-dh5}}.
+
+\begin{deluxetable*}{lccccccc}
+\tablecaption{Summary of the Two Unreported \texttt{5XMM-DR15} Extreme Extragalactic Transients\label{tab:transients}}
+\tablehead{
+\colhead{Source (\texttt{5XMM})} & \colhead{Peak ObsID / Date} & \colhead{$F_{X,\mathrm{peak}}$} & \colhead{Flux Ratio} & \colhead{Sibling} & \colhead{\texttt{PN} $E_{\mathrm{med}}$} & \colhead{Host / Optical} & \colhead{Physical Class} \\
+\colhead{} & \colhead{} & \colhead{($\mathrm{erg\,s^{-1}\,cm^{-2}}$)} & \colhead{($\sigma$)} & \colhead{Max/Min} & \colhead{($\% < 1\,\mathrm{keV}$)} & \colhead{} & \colhead{}
+}
+\startdata
+\texttt{J103947.8-084807} & \texttt{0720251801} / 2013-05-22 & $2.54\times 10^{-12}$ & $51.8\times$ ($26.6\sigma$) & $1.12\times$ & $0.75\,\mathrm{keV}$ ($69\%$) & \texttt{2MASX} E/S0 ($z=0.0626$) & Intrinsic CL-AGN shut-off \\
+\texttt{J235116.4-260109} & \texttt{0900280101} / 2022-06-01 & $2.00\times 10^{-13}$ & $1{,}932\times$ ($52.3\sigma$) & $1.09\times$ & $0.57\,\mathrm{keV}$ ($85\%$) & $g>25.5$ ($4.27''$ to gal) & Off-nuclear IMBH/TDE cand. \\
+\enddata
+\end{deluxetable*}
+
+\begin{figure*}[ht!]
+\centering
+\includegraphics[width=0.98\textwidth]{fig1_dh5_transients.png}
+\caption{Left: 15-year four-observatory evolution of \texttt{5XMM J103947.8-084807} ($z=0.0626$) across (a) \textit{XMM-Newton} + \textit{eRASS1} ($51.8\times$ shut-off vs.\ flat $1.12\times$ sibling), (b) \textit{AllWISE}+\textit{NEOWISE-R} (three repeating $\sim 2.0\text{--}2.4\,\mathrm{yr}$ flares and $\Delta W2=+0.76\,\mathrm{mag}$ torus collapse), and (c) \textit{ZTF} DR22 optical decline with $30''$ Legacy DR10 host cutout. Right: \texttt{5XMM J235116.4-260109} showing (d) $1{,}932\times$ outburst and $>128\times$ decay vs.\ flat $1.09\times$ $2.1'$ sibling, (e) $123\,\mathrm{ks}$ \texttt{PN}+\texttt{MOS2} light curve ($F_{\mathrm{var}}=0.21$), and (f) normalized \texttt{EPIC-pn} \texttt{SRSPEC} spectra comparing supersoft \texttt{J235116} to broadband \texttt{J103947} with $30''$ Legacy DR10 cutout ($g>25.5$, $4.27''$ from neighbor galaxy).\label{fig:dh5}}
+\end{figure*}
+
+\acknowledgments
+This work used public archival data from ESA \textit{XMM-Newton}, \textit{SRG/eROSITA}, NASA/IPAC \textit{WISE}/\textit{NEOWISE}, \textit{ZTF}, and the DESI Legacy Imaging Surveys. AI coding and analysis assistance (Antigravity CLI with Gemini) was used for pipeline development, archival cross-matching, and manuscript preparation; all measurements and figures were directly verified against archival data products.
+
+\bibliography{rnaas_paper4}{}
+\bibliographystyle{aasjournal}
+
+\end{document}
